@@ -18,15 +18,9 @@
 - 💻 Exploring **HTML, CSS and JavaScript**.
 - 🚀 Interested in Artificial Intelligence.
 - 🎯 My goal is to become a skilled developer.
-- 📍 Uzbekistan 🇺🇿
+- 📍 Karapakpakstan 
 
 ---
-
-## ⚡ Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=kotlin,android,html,css,js,python,git,github&theme=dark" />
-</p>
 
 ---
 
